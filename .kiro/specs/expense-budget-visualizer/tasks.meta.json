@@ -1,0 +1,407 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "2.1 Define CSS custom properties and dark-mode overrides in `css/style.css`": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421598339
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422268591
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422284716
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422400699
+      }
+    ],
+    "2.2 Implement CSS Grid layout, balance banner, and base component styles": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421598645
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422268675
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422406483
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422502637
+      }
+    ],
+    "3.1 Define constants and state object": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421598775
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422268749
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422285533
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422401683
+      }
+    ],
+    "3.2 Implement storage layer functions": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421598885
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422268832
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422407289
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422503331
+      }
+    ],
+    "4.1 Implement `generateUUID()` and `validateForm()`": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421598983
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422268915
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422509066
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422587664
+      }
+    ],
+    "4.2 Implement `addTransaction()` and `deleteTransaction()`": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421599062
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422268985
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422595664
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422653618
+      }
+    ],
+    "4.3 Implement `computeBalance()`, `computeCategoryTotals()`, and `computeMonthlySummary()`": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421599125
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422269054
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422510078
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422588454
+      }
+    ],
+    "4.4 Implement `sortTransactions()`": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421599200
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422269122
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422510994
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422589457
+      }
+    ],
+    "5.1 Implement DOM helper functions": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421599268
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422269189
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422596213
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422654451
+      }
+    ],
+    "5.2 Implement `renderBalance()` and `renderTransactionList()`": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421599334
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422269266
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422659700
+      }
+    ],
+    "5.3 Implement `renderSortControl()` and `applyTheme()`": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421599424
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422269333
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422660642
+      }
+    ],
+    "5.4 Implement master `render()` function": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421599514
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422269401
+      }
+    ],
+    "6.1 Implement chart helper functions and `initChart()`": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421599589
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422269471
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422661393
+      }
+    ],
+    "6.2 Implement `updateChart()`, `destroyChart()`, and `renderChart()`": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421599663
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422269580
+      }
+    ],
+    "7.1 Implement `renderMonthlySummary()`": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421599726
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422269650
+      }
+    ],
+    "8.1 Implement `init()` and `attachEventListeners()`": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421599797
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422269713
+      }
+    ],
+    "8.2 Implement form submit handler with inline validation and reset": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421599883
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422269777
+      }
+    ],
+    "8.3 Implement delete, sort, theme toggle, and month navigation handlers": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421599953
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422269849
+      }
+    ],
+    "9. Checkpoint — verify core functionality end-to-end": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421600035
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422269910
+      }
+    ],
+    "10.1 Harden LocalStorage unavailability path": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421600125
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422269975
+      }
+    ],
+    "10.2 Harden corrupt JSON and Chart.js CDN failure paths": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421600198
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422270042
+      }
+    ],
+    "10.3 Verify all empty-state regions": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421600271
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422270121
+      }
+    ],
+    "11. Final checkpoint — full regression pass": [
+      {
+        "executionId": "32257924-2557-4269-b001-3044e0882d57",
+        "chatSessionId": "sess_d89683a6-ffb9-4d98-ab5a-dc4a7dda939e",
+        "timestamp": 1782421600352
+      },
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422270189
+      }
+    ],
+    "2. Implement CSS foundation and theming": [
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422502707
+      }
+    ],
+    "3. Implement constants, state object, and storage layer in `js/app.js`": [
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422503442
+      }
+    ],
+    "4. Implement business logic functions in `js/app.js`": [
+      {
+        "executionId": "1307c641-9966-4728-b0b0-a12975eb6104",
+        "chatSessionId": "sess_adabbb6b-df1f-4676-95c9-39b5f179be26",
+        "timestamp": 1782422653743
+      }
+    ]
+  }
+}
